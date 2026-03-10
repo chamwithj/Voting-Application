@@ -1,35 +1,13 @@
-# --- General ---
-.DS_Store
-.idea/
-.vscode/
-*.swp
-*.log
+# Node/Angular
+**/node_modules/
+**/dist/
+**/.angular/
 
-# --- Frontend (Angular) ---
-**/frontend/node_modules/
-**/frontend/dist/
-**/frontend/tmp/
-**/frontend/out-tsc/
-**/frontend/bazel-out/
-# Ignore Angular CLI cache
-**/frontend/.angular/
-
-# --- Backend (Spring Boot) ---
-**/backend/target/
-**/backend/bin/
-**/backend/build/
-**/backend/.gradle/
-**/backend/.mvn/
-
-# Compiled Java class files
+# Java/SpringBoot
+**/target/
+**/.mvn/
 *.class
 
-# Log files
-**/backend/logs/
-
-# Package file for Maven/Gradle
-**/backend/help.md
-**/backend/.mvn/wrapper/maven-wrapper.jar
-
-# --- OS specific ---
-Thumbs.db
+# IDEs
+.idea/
+.vscode/
