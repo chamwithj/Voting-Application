@@ -4,19 +4,20 @@ import jakarta.persistence.Embeddable;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+
 @Data
 @NoArgsConstructor
 @Embeddable
 public class OptionVote {
-    private String voteOption;
+    private String optionText;
     private Long voteCount;
 
     public String getVoteOption() {
-        return voteOption;
+        return optionText;
     }
 
     public void setVoteOption(String voteOption) {
-        this.voteOption = voteOption;
+        this.optionText = voteOption;
     }
 
     public Long getVoteCount() {
